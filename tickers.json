@@ -1,0 +1,4502 @@
+[
+  {
+    "ticker": "AAM",
+    "description_preview": "AA Mission Acquis",
+    "truncated": true
+  },
+  {
+    "ticker": "AAOI",
+    "description_preview": "Applied Optoelect",
+    "truncated": true
+  },
+  {
+    "ticker": "ABVX",
+    "description_preview": "Abivax SA is a cl",
+    "truncated": true
+  },
+  {
+    "ticker": "AAON",
+    "description_preview": "AAON, Inc. is a c",
+    "truncated": true
+  },
+  {
+    "ticker": "AAT",
+    "description_preview": "American Assets T",
+    "truncated": true
+  },
+  {
+    "ticker": "ACIU",
+    "description_preview": "AC Immune is a cl",
+    "truncated": true
+  },
+  {
+    "ticker": "RLAY",
+    "description_preview": "Relay Therapeutic",
+    "truncated": true
+  },
+  {
+    "ticker": "RLGT",
+    "description_preview": "Radiant Logistics",
+    "truncated": true
+  },
+  {
+    "ticker": "ABCB",
+    "description_preview": "Ameris Bancorp is",
+    "truncated": true
+  },
+  {
+    "ticker": "ABCL",
+    "description_preview": "AbCellera Biologi",
+    "truncated": true
+  },
+  {
+    "ticker": "ABNB",
+    "description_preview": "Airbnb, Inc. oper",
+    "truncated": true
+  },
+  {
+    "ticker": "ABR",
+    "description_preview": "Arbor Realty Trus",
+    "truncated": true
+  },
+  {
+    "ticker": "ABSI",
+    "description_preview": "Absci Corporation",
+    "truncated": true
+  },
+  {
+    "ticker": "ABX",
+    "description_preview": "Abacus Global Man",
+    "truncated": true
+  },
+  {
+    "ticker": "ACDC",
+    "description_preview": "ProFrac Holding C",
+    "truncated": true
+  },
+  {
+    "ticker": "ACEL",
+    "description_preview": "Accel Entertainme",
+    "truncated": true
+  },
+  {
+    "ticker": "ACHC",
+    "description_preview": "Acadia Healthcare",
+    "truncated": true
+  },
+  {
+    "ticker": "ACHR",
+    "description_preview": "Archer Aviation I",
+    "truncated": true
+  },
+  {
+    "ticker": "AMH",
+    "description_preview": "American Homes 4",
+    "truncated": true
+  },
+  {
+    "ticker": "AMKR",
+    "description_preview": "Amkor is an outso",
+    "truncated": true
+  },
+  {
+    "ticker": "ACHV",
+    "description_preview": "Achieve Life Scie",
+    "truncated": true
+  },
+  {
+    "ticker": "ACIC",
+    "description_preview": "American Coastal",
+    "truncated": true
+  },
+  {
+    "ticker": "ANSC",
+    "description_preview": "Agriculture & Nat",
+    "truncated": true
+  },
+  {
+    "ticker": "ACMR",
+    "description_preview": "ACM Research, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "ADI",
+    "description_preview": "Analog Devices, I",
+    "truncated": true
+  },
+  {
+    "ticker": "ADMA",
+    "description_preview": "ADMA Biologics is",
+    "truncated": true
+  },
+  {
+    "ticker": "ADPT",
+    "description_preview": "Adaptive Biotechn",
+    "truncated": true
+  },
+  {
+    "ticker": "AEHR",
+    "description_preview": "Aehr Test Systems",
+    "truncated": true
+  },
+  {
+    "ticker": "AENT",
+    "description_preview": "Alliance Entertai",
+    "truncated": true
+  },
+  {
+    "ticker": "AEO",
+    "description_preview": "American Eagle Ou",
+    "truncated": true
+  },
+  {
+    "ticker": "API",
+    "description_preview": "Agora, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "AESI",
+    "description_preview": "Atlas Energy Solu",
+    "truncated": true
+  },
+  {
+    "ticker": "AEVA",
+    "description_preview": "Aeva Technologies",
+    "truncated": true
+  },
+  {
+    "ticker": "AFG",
+    "description_preview": "American Financia",
+    "truncated": true
+  },
+  {
+    "ticker": "AFL",
+    "description_preview": "Aflac Incorporate",
+    "truncated": true
+  },
+  {
+    "ticker": "AFRM",
+    "description_preview": "Affirm Holdings,",
+    "truncated": true
+  },
+  {
+    "ticker": "AFYA",
+    "description_preview": "Afya Limited is t",
+    "truncated": true
+  },
+  {
+    "ticker": "AGL",
+    "description_preview": "agilon health, in",
+    "truncated": true
+  },
+  {
+    "ticker": "AGX",
+    "description_preview": "Argan, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "AHH",
+    "description_preview": "Armada Hoffler Pr",
+    "truncated": true
+  },
+  {
+    "ticker": "AHL",
+    "description_preview": "Aspen Insurance H",
+    "truncated": true
+  },
+  {
+    "ticker": "AHR",
+    "description_preview": "American Healthca",
+    "truncated": true
+  },
+  {
+    "ticker": "AI",
+    "description_preview": "C3.ai is an Enter",
+    "truncated": true
+  },
+  {
+    "ticker": "AKAM",
+    "description_preview": "Akamai Technologi",
+    "truncated": true
+  },
+  {
+    "ticker": "AL",
+    "description_preview": "Air Lease Corpora",
+    "truncated": true
+  },
+  {
+    "ticker": "ALAB",
+    "description_preview": "Astera Labs, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "ALDF",
+    "description_preview": "Aldel Financial I",
+    "truncated": true
+  },
+  {
+    "ticker": "ALGT",
+    "description_preview": "Allegiant Travel",
+    "truncated": true
+  },
+  {
+    "ticker": "ALHC",
+    "description_preview": "Alignment Healthc",
+    "truncated": true
+  },
+  {
+    "ticker": "STN",
+    "description_preview": "The provided docu",
+    "truncated": true
+  },
+  {
+    "ticker": "ALKT",
+    "description_preview": "Alkami Technology",
+    "truncated": true
+  },
+  {
+    "ticker": "ALLO",
+    "description_preview": "Allogene Therapeu",
+    "truncated": true
+  },
+  {
+    "ticker": "ALLT",
+    "description_preview": "Allot Ltd. provid",
+    "truncated": true
+  },
+  {
+    "ticker": "ALMU",
+    "description_preview": "Aeluma, Inc. deve",
+    "truncated": true
+  },
+  {
+    "ticker": "ALNY",
+    "description_preview": "Alnylam Pharmaceu",
+    "truncated": true
+  },
+  {
+    "ticker": "ALRM",
+    "description_preview": "Alarm.com is a pl",
+    "truncated": true
+  },
+  {
+    "ticker": "ALT",
+    "description_preview": "Altimmune, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "ALTI",
+    "description_preview": "AlTi Global, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "ALVO",
+    "description_preview": "Alvotech is a ver",
+    "truncated": true
+  },
+  {
+    "ticker": "AM",
+    "description_preview": "Antero Midstream",
+    "truncated": true
+  },
+  {
+    "ticker": "AMBA",
+    "description_preview": "Ambarella, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "AMBP",
+    "description_preview": "Ardagh Metal Pack",
+    "truncated": true
+  },
+  {
+    "ticker": "AMCX",
+    "description_preview": "AMC Networks is a",
+    "truncated": true
+  },
+  {
+    "ticker": "AMLX",
+    "description_preview": "Amylyx Pharmaceut",
+    "truncated": true
+  },
+  {
+    "ticker": "AMPH",
+    "description_preview": "Amphastar Pharmac",
+    "truncated": true
+  },
+  {
+    "ticker": "AMPL",
+    "description_preview": "Amplitude, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "AMRC",
+    "description_preview": "Ameresco, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "AMRX",
+    "description_preview": "Amneal Pharmaceut",
+    "truncated": true
+  },
+  {
+    "ticker": "AMX",
+    "description_preview": "América Móvil is",
+    "truncated": true
+  },
+  {
+    "ticker": "AMZN",
+    "description_preview": "Amazon.com, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "ANET",
+    "description_preview": "Arista Networks i",
+    "truncated": true
+  },
+  {
+    "ticker": "ANGI",
+    "description_preview": "Angi Inc. connect",
+    "truncated": true
+  },
+  {
+    "ticker": "ANGX",
+    "description_preview": "Angel Studios, In",
+    "truncated": true
+  },
+  {
+    "ticker": "ANIP",
+    "description_preview": "ANI Pharmaceutica",
+    "truncated": true
+  },
+  {
+    "ticker": "ANRO",
+    "description_preview": "Alto Neuroscience",
+    "truncated": true
+  },
+  {
+    "ticker": "AOS",
+    "description_preview": "A. O. Smith Corpo",
+    "truncated": true
+  },
+  {
+    "ticker": "AOSL",
+    "description_preview": "Alpha and Omega S",
+    "truncated": true
+  },
+  {
+    "ticker": "APG",
+    "description_preview": "APi Group Corpora",
+    "truncated": true
+  },
+  {
+    "ticker": "APGE",
+    "description_preview": "Apogee Therapeuti",
+    "truncated": true
+  },
+  {
+    "ticker": "APLD",
+    "description_preview": "Applied Digital C",
+    "truncated": true
+  },
+  {
+    "ticker": "APLE",
+    "description_preview": "Apple Hospitality",
+    "truncated": true
+  },
+  {
+    "ticker": "APLS",
+    "description_preview": "Apellis Pharmaceu",
+    "truncated": true
+  },
+  {
+    "ticker": "APO",
+    "description_preview": "Apollo is a globa",
+    "truncated": true
+  },
+  {
+    "ticker": "APP",
+    "description_preview": "AppLovin Corporat",
+    "truncated": true
+  },
+  {
+    "ticker": "APPN",
+    "description_preview": "Appian Corporatio",
+    "truncated": true
+  },
+  {
+    "ticker": "AR",
+    "description_preview": "Antero Resources",
+    "truncated": true
+  },
+  {
+    "ticker": "ARE",
+    "description_preview": "Alexandria Real E",
+    "truncated": true
+  },
+  {
+    "ticker": "ARES",
+    "description_preview": "Ares Management C",
+    "truncated": true
+  },
+  {
+    "ticker": "ARHS",
+    "description_preview": "Arhaus, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "ARKO",
+    "description_preview": "ARKO Corp. is a l",
+    "truncated": true
+  },
+  {
+    "ticker": "ARLP",
+    "description_preview": "Alliance Resource",
+    "truncated": true
+  },
+  {
+    "ticker": "ARQT",
+    "description_preview": "Arcutis Biotherap",
+    "truncated": true
+  },
+  {
+    "ticker": "ARR",
+    "description_preview": "ARMOUR Residentia",
+    "truncated": true
+  },
+  {
+    "ticker": "ASAN",
+    "description_preview": "Asana is an enter",
+    "truncated": true
+  },
+  {
+    "ticker": "ASGN",
+    "description_preview": "ASGN Incorporated",
+    "truncated": true
+  },
+  {
+    "ticker": "ASLE",
+    "description_preview": "AerSale Corporati",
+    "truncated": true
+  },
+  {
+    "ticker": "ASPI",
+    "description_preview": "ASP Isotopes Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "ASST",
+    "description_preview": "Asset Entities is",
+    "truncated": true
+  },
+  {
+    "ticker": "ASTH",
+    "description_preview": "Astrana Health is",
+    "truncated": true
+  },
+  {
+    "ticker": "ASTS",
+    "description_preview": "AST SpaceMobile,",
+    "truncated": true
+  },
+  {
+    "ticker": "ATAI",
+    "description_preview": "ATAI Life Science",
+    "truncated": true
+  },
+  {
+    "ticker": "ATAT",
+    "description_preview": "Atour Lifestyle H",
+    "truncated": true
+  },
+  {
+    "ticker": "ATEX",
+    "description_preview": "Anterix Inc. part",
+    "truncated": true
+  },
+  {
+    "ticker": "ATGL",
+    "description_preview": "Alpha Technology",
+    "truncated": true
+  },
+  {
+    "ticker": "ATHM",
+    "description_preview": "Autohome Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "ATLC",
+    "description_preview": "Atlanticus is a f",
+    "truncated": true
+  },
+  {
+    "ticker": "ATNI",
+    "description_preview": "ATN International",
+    "truncated": true
+  },
+  {
+    "ticker": "ATXS",
+    "description_preview": "Astria Therapeuti",
+    "truncated": true
+  },
+  {
+    "ticker": "AUNA",
+    "description_preview": "Auna S.A. is a he",
+    "truncated": true
+  },
+  {
+    "ticker": "AUR",
+    "description_preview": "Aurora Innovation",
+    "truncated": true
+  },
+  {
+    "ticker": "AURA",
+    "description_preview": "Aura Biosciences,",
+    "truncated": true
+  },
+  {
+    "ticker": "AVBP",
+    "description_preview": "ArriVent BioPharm",
+    "truncated": true
+  },
+  {
+    "ticker": "AVGO",
+    "description_preview": "Broadcom is a glo",
+    "truncated": true
+  },
+  {
+    "ticker": "BLND",
+    "description_preview": "Blend Labs, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "B",
+    "description_preview": "Based on the comp",
+    "truncated": true
+  },
+  {
+    "ticker": "AVO",
+    "description_preview": "Mission Produce,",
+    "truncated": true
+  },
+  {
+    "ticker": "AVPT",
+    "description_preview": "AvePoint provides",
+    "truncated": true
+  },
+  {
+    "ticker": "AVXL",
+    "description_preview": "Anavex Life Scien",
+    "truncated": true
+  },
+  {
+    "ticker": "AXON",
+    "description_preview": "Axon Enterprise,",
+    "truncated": true
+  },
+  {
+    "ticker": "AXSM",
+    "description_preview": "Axsome Therapeuti",
+    "truncated": true
+  },
+  {
+    "ticker": "AXTI",
+    "description_preview": "AXT, Inc. is a ma",
+    "truncated": true
+  },
+  {
+    "ticker": "BABA",
+    "description_preview": "Alibaba Group Hol",
+    "truncated": true
+  },
+  {
+    "ticker": "BACQ",
+    "description_preview": "Bleichroeder Acqu",
+    "truncated": true
+  },
+  {
+    "ticker": "BAND",
+    "description_preview": "Bandwidth Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "BBCP",
+    "description_preview": "Concrete Pumping",
+    "truncated": true
+  },
+  {
+    "ticker": "BBIO",
+    "description_preview": "BridgeBio Pharma,",
+    "truncated": true
+  },
+  {
+    "ticker": "BCAL",
+    "description_preview": "California BanCor",
+    "truncated": true
+  },
+  {
+    "ticker": "BCML",
+    "description_preview": "BayCom Corp is a",
+    "truncated": true
+  },
+  {
+    "ticker": "BCYC",
+    "description_preview": "Bicycle Therapeut",
+    "truncated": true
+  },
+  {
+    "ticker": "BDN",
+    "description_preview": "Brandywine Realty",
+    "truncated": true
+  },
+  {
+    "ticker": "BE",
+    "description_preview": "Bloom Energy Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "BTE",
+    "description_preview": "Based on its prim",
+    "truncated": true
+  },
+  {
+    "ticker": "BEKE",
+    "description_preview": "KE Holdings Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "BEN",
+    "description_preview": "Franklin Resource",
+    "truncated": true
+  },
+  {
+    "ticker": "BETR",
+    "description_preview": "Better Home & Fin",
+    "truncated": true
+  },
+  {
+    "ticker": "BFLY",
+    "description_preview": "Butterfly Network",
+    "truncated": true
+  },
+  {
+    "ticker": "BFS",
+    "description_preview": "Saul Centers, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "BFST",
+    "description_preview": "Business First Ba",
+    "truncated": true
+  },
+  {
+    "ticker": "BH",
+    "description_preview": "Biglari Holdings",
+    "truncated": true
+  },
+  {
+    "ticker": "BHVN",
+    "description_preview": "Biohaven is a bio",
+    "truncated": true
+  },
+  {
+    "ticker": "BIDU",
+    "description_preview": "Baidu, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "BILI",
+    "description_preview": "Bilibili Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "BILL",
+    "description_preview": "BILL Holdings, In",
+    "truncated": true
+  },
+  {
+    "ticker": "BIO",
+    "description_preview": "Bio-Rad Laborator",
+    "truncated": true
+  },
+  {
+    "ticker": "BIOA",
+    "description_preview": "BioAge Labs, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "BITF",
+    "description_preview": "Based on the risk",
+    "truncated": true
+  },
+  {
+    "ticker": "BKE",
+    "description_preview": "The Buckle, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "BKU",
+    "description_preview": "BankUnited, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "BKV",
+    "description_preview": "BKV Corporation i",
+    "truncated": true
+  },
+  {
+    "ticker": "BL",
+    "description_preview": "BlackLine, Inc. p",
+    "truncated": true
+  },
+  {
+    "ticker": "BLFS",
+    "description_preview": "BioLife Solutions",
+    "truncated": true
+  },
+  {
+    "ticker": "BLK",
+    "description_preview": "BlackRock is a pu",
+    "truncated": true
+  },
+  {
+    "ticker": "BMBL",
+    "description_preview": "Bumble Inc. is an",
+    "truncated": true
+  },
+  {
+    "ticker": "BMRC",
+    "description_preview": "Bank of Marin Ban",
+    "truncated": true
+  },
+  {
+    "ticker": "BNTX",
+    "description_preview": "BioNTech is a glo",
+    "truncated": true
+  },
+  {
+    "ticker": "BOW",
+    "description_preview": "Bowhead Specialty",
+    "truncated": true
+  },
+  {
+    "ticker": "BOX",
+    "description_preview": "Box, Inc. is an I",
+    "truncated": true
+  },
+  {
+    "ticker": "BR",
+    "description_preview": "Broadridge is a g",
+    "truncated": true
+  },
+  {
+    "ticker": "BRKR",
+    "description_preview": "Bruker Corporatio",
+    "truncated": true
+  },
+  {
+    "ticker": "BRO",
+    "description_preview": "Brown & Brown, In",
+    "truncated": true
+  },
+  {
+    "ticker": "BROS",
+    "description_preview": "Dutch Bros Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "BRZE",
+    "description_preview": "Braze, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "BSM",
+    "description_preview": "Black Stone Miner",
+    "truncated": true
+  },
+  {
+    "ticker": "BSRR",
+    "description_preview": "Sierra Bancorp is",
+    "truncated": true
+  },
+  {
+    "ticker": "BSVN",
+    "description_preview": "Bank7 Corp. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "BSY",
+    "description_preview": "Bentley Systems i",
+    "truncated": true
+  },
+  {
+    "ticker": "BTG",
+    "description_preview": "B2Gold Corp. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "BTSG",
+    "description_preview": "BrightSpring Heal",
+    "truncated": true
+  },
+  {
+    "ticker": "BUD",
+    "description_preview": "Anheuser-Busch In",
+    "truncated": true
+  },
+  {
+    "ticker": "BUR",
+    "description_preview": "Burford Capital L",
+    "truncated": true
+  },
+  {
+    "ticker": "BVN",
+    "description_preview": "Compañía de Minas",
+    "truncated": true
+  },
+  {
+    "ticker": "BWB",
+    "description_preview": "Bridgewater Bancs",
+    "truncated": true
+  },
+  {
+    "ticker": "BWFG",
+    "description_preview": "Bankwell Financia",
+    "truncated": true
+  },
+  {
+    "ticker": "BWIN",
+    "description_preview": "The Baldwin Insur",
+    "truncated": true
+  },
+  {
+    "ticker": "BWMN",
+    "description_preview": "Bowman Consulting",
+    "truncated": true
+  },
+  {
+    "ticker": "BX",
+    "description_preview": "Blackstone is the",
+    "truncated": true
+  },
+  {
+    "ticker": "BXMT",
+    "description_preview": "Blackstone Mortga",
+    "truncated": true
+  },
+  {
+    "ticker": "BYD",
+    "description_preview": "Boyd Gaming Corpo",
+    "truncated": true
+  },
+  {
+    "ticker": "BYND",
+    "description_preview": "Beyond Meat is a",
+    "truncated": true
+  },
+  {
+    "ticker": "BZ",
+    "description_preview": "Kanzhun Limited i",
+    "truncated": true
+  },
+  {
+    "ticker": "CAE",
+    "description_preview": "The provided docu",
+    "truncated": true
+  },
+  {
+    "ticker": "CAKE",
+    "description_preview": "The Cheesecake Fa",
+    "truncated": true
+  },
+  {
+    "ticker": "CAPR",
+    "description_preview": "Capricor Therapeu",
+    "truncated": true
+  },
+  {
+    "ticker": "CARG",
+    "description_preview": "CarGurus, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "CARS",
+    "description_preview": "Cars.com Inc., op",
+    "truncated": true
+  },
+  {
+    "ticker": "CATY",
+    "description_preview": "Cathay General Ba",
+    "truncated": true
+  },
+  {
+    "ticker": "CAVA",
+    "description_preview": "CAVA Group, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "CBC",
+    "description_preview": "Central Bancompan",
+    "truncated": true
+  },
+  {
+    "ticker": "CBIO",
+    "description_preview": "Crescent Biopharm",
+    "truncated": true
+  },
+  {
+    "ticker": "CBL",
+    "description_preview": "CBL & Associates",
+    "truncated": true
+  },
+  {
+    "ticker": "CBLL",
+    "description_preview": "CeriBell, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "CBSH",
+    "description_preview": "Commerce Bancshar",
+    "truncated": true
+  },
+  {
+    "ticker": "CCB",
+    "description_preview": "Coastal Financial",
+    "truncated": true
+  },
+  {
+    "ticker": "CCIX",
+    "description_preview": "Churchill Capital",
+    "truncated": true
+  },
+  {
+    "ticker": "CCOI",
+    "description_preview": "Cogent Communicat",
+    "truncated": true
+  },
+  {
+    "ticker": "CCRN",
+    "description_preview": "Cross Country Hea",
+    "truncated": true
+  },
+  {
+    "ticker": "CCS",
+    "description_preview": "Century Communiti",
+    "truncated": true
+  },
+  {
+    "ticker": "CCU",
+    "description_preview": "Compañía Cervecer",
+    "truncated": true
+  },
+  {
+    "ticker": "CD",
+    "description_preview": "Mercurity Fintech",
+    "truncated": true
+  },
+  {
+    "ticker": "CDNS",
+    "description_preview": "Cadence Design Sy",
+    "truncated": true
+  },
+  {
+    "ticker": "CDP",
+    "description_preview": "COPT Defense Prop",
+    "truncated": true
+  },
+  {
+    "ticker": "CELC",
+    "description_preview": "Celcuity Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "CENT",
+    "description_preview": "Central Garden &",
+    "truncated": true
+  },
+  {
+    "ticker": "CEVA",
+    "description_preview": "Ceva, Inc. is a c",
+    "truncated": true
+  },
+  {
+    "ticker": "CFLT",
+    "description_preview": "Confluent is a co",
+    "truncated": true
+  },
+  {
+    "ticker": "CG",
+    "description_preview": "Carlyle is a glob",
+    "truncated": true
+  },
+  {
+    "ticker": "CHEF",
+    "description_preview": "The Chefs' Wareho",
+    "truncated": true
+  },
+  {
+    "ticker": "CHH",
+    "description_preview": "Choice Hotels Int",
+    "truncated": true
+  },
+  {
+    "ticker": "CHKP",
+    "description_preview": "Check Point Softw",
+    "truncated": true
+  },
+  {
+    "ticker": "CLH",
+    "description_preview": "Clean Harbors, In",
+    "truncated": true
+  },
+  {
+    "ticker": "CIM",
+    "description_preview": "Chimera Investmen",
+    "truncated": true
+  },
+  {
+    "ticker": "CION",
+    "description_preview": "CĪON Investment C",
+    "truncated": true
+  },
+  {
+    "ticker": "CLDT",
+    "description_preview": "Chatham Lodging T",
+    "truncated": true
+  },
+  {
+    "ticker": "CLDX",
+    "description_preview": "Celldex Therapeut",
+    "truncated": true
+  },
+  {
+    "ticker": "CLNE",
+    "description_preview": "Clean Energy Fuel",
+    "truncated": true
+  },
+  {
+    "ticker": "CLOV",
+    "description_preview": "Clover Health is",
+    "truncated": true
+  },
+  {
+    "ticker": "CLSK",
+    "description_preview": "CleanSpark is a d",
+    "truncated": true
+  },
+  {
+    "ticker": "CMCSA",
+    "description_preview": "Comcast is a glob",
+    "truncated": true
+  },
+  {
+    "ticker": "CMPR",
+    "description_preview": "Cimpress is a col",
+    "truncated": true
+  },
+  {
+    "ticker": "AXG",
+    "description_preview": "Solowin Holdings",
+    "truncated": true
+  },
+  {
+    "ticker": "AXL",
+    "description_preview": "American Axle & M",
+    "truncated": true
+  },
+  {
+    "ticker": "RLJ",
+    "description_preview": "RLJ Lodging Trust",
+    "truncated": true
+  },
+  {
+    "ticker": "RLX",
+    "description_preview": "RLX Technology In",
+    "truncated": true
+  },
+  {
+    "ticker": "BBW",
+    "description_preview": "Build-A-Bear Work",
+    "truncated": true
+  },
+  {
+    "ticker": "CIGI",
+    "description_preview": "Based on the docu",
+    "truncated": true
+  },
+  {
+    "ticker": "U",
+    "description_preview": "Unity Software In",
+    "truncated": true
+  },
+  {
+    "ticker": "SJM",
+    "description_preview": "The J. M. Smucker",
+    "truncated": true
+  },
+  {
+    "ticker": "BLSH",
+    "description_preview": "The provided docu",
+    "truncated": true
+  },
+  {
+    "ticker": "BLTE",
+    "description_preview": "The company is a",
+    "truncated": true
+  },
+  {
+    "ticker": "BMA",
+    "description_preview": "Banco Macro S.A.",
+    "truncated": true
+  },
+  {
+    "ticker": "BNL",
+    "description_preview": "Broadstone Net Le",
+    "truncated": true
+  },
+  {
+    "ticker": "BOC",
+    "description_preview": "Boston Omaha Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "BOKF",
+    "description_preview": "BOK Financial is",
+    "truncated": true
+  },
+  {
+    "ticker": "RMD",
+    "description_preview": "ResMed is a globa",
+    "truncated": true
+  },
+  {
+    "ticker": "WK",
+    "description_preview": "Workiva Inc. prov",
+    "truncated": true
+  },
+  {
+    "ticker": "BWLP",
+    "description_preview": "BW LPG Limited is",
+    "truncated": true
+  },
+  {
+    "ticker": "HAS",
+    "description_preview": "Hasbro is a game,",
+    "truncated": true
+  },
+  {
+    "ticker": "RMNI",
+    "description_preview": "Rimini Street, In",
+    "truncated": true
+  },
+  {
+    "ticker": "CCL",
+    "description_preview": "Carnival Corporat",
+    "truncated": true
+  },
+  {
+    "ticker": "RMR",
+    "description_preview": "The RMR Group Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "CELH",
+    "description_preview": "Celsius Holdings,",
+    "truncated": true
+  },
+  {
+    "ticker": "CGON",
+    "description_preview": "CG Oncology, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "SKYH",
+    "description_preview": "Sky Harbour Group",
+    "truncated": true
+  },
+  {
+    "ticker": "STNG",
+    "description_preview": "Scorpio Tankers I",
+    "truncated": true
+  },
+  {
+    "ticker": "RNA",
+    "description_preview": "Avidity Bioscienc",
+    "truncated": true
+  },
+  {
+    "ticker": "RNG",
+    "description_preview": "RingCentral provi",
+    "truncated": true
+  },
+  {
+    "ticker": "CHYM",
+    "description_preview": "Chime Financial,",
+    "truncated": true
+  },
+  {
+    "ticker": "SLAB",
+    "description_preview": "Silicon Laborator",
+    "truncated": true
+  },
+  {
+    "ticker": "CMPX",
+    "description_preview": "Compass Therapeut",
+    "truncated": true
+  },
+  {
+    "ticker": "CMTG",
+    "description_preview": "Claros Mortgage T",
+    "truncated": true
+  },
+  {
+    "ticker": "CNOB",
+    "description_preview": "ConnectOne Bancor",
+    "truncated": true
+  },
+  {
+    "ticker": "CNQ",
+    "description_preview": "Canadian Natural",
+    "truncated": true
+  },
+  {
+    "ticker": "CNS",
+    "description_preview": "Cohen & Steers is",
+    "truncated": true
+  },
+  {
+    "ticker": "CNXC",
+    "description_preview": "Concentrix is a g",
+    "truncated": true
+  },
+  {
+    "ticker": "CNXN",
+    "description_preview": "PC Connection, In",
+    "truncated": true
+  },
+  {
+    "ticker": "COCO",
+    "description_preview": "The Vita Coco Com",
+    "truncated": true
+  },
+  {
+    "ticker": "CODI",
+    "description_preview": "Compass Diversifi",
+    "truncated": true
+  },
+  {
+    "ticker": "COF",
+    "description_preview": "Capital One Finan",
+    "truncated": true
+  },
+  {
+    "ticker": "COIN",
+    "description_preview": "Coinbase Global,",
+    "truncated": true
+  },
+  {
+    "ticker": "COKE",
+    "description_preview": "Coca-Cola Consoli",
+    "truncated": true
+  },
+  {
+    "ticker": "COLL",
+    "description_preview": "Collegium Pharmac",
+    "truncated": true
+  },
+  {
+    "ticker": "COLM",
+    "description_preview": "Columbia Sportswe",
+    "truncated": true
+  },
+  {
+    "ticker": "COMP",
+    "description_preview": "Compass is a tech",
+    "truncated": true
+  },
+  {
+    "ticker": "CON",
+    "description_preview": "Concentra Group H",
+    "truncated": true
+  },
+  {
+    "ticker": "CORT",
+    "description_preview": "Corcept Therapeut",
+    "truncated": true
+  },
+  {
+    "ticker": "COUR",
+    "description_preview": "Coursera is a glo",
+    "truncated": true
+  },
+  {
+    "ticker": "CPB",
+    "description_preview": "The Campbell's Co",
+    "truncated": true
+  },
+  {
+    "ticker": "CPNG",
+    "description_preview": "Coupang, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "CPRT",
+    "description_preview": "Copart, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "CPRX",
+    "description_preview": "Catalyst Pharmace",
+    "truncated": true
+  },
+  {
+    "ticker": "CPT",
+    "description_preview": "Camden Property T",
+    "truncated": true
+  },
+  {
+    "ticker": "CRAN",
+    "description_preview": "Crane Harbor Acqu",
+    "truncated": true
+  },
+  {
+    "ticker": "CRDO",
+    "description_preview": "Credo Technology",
+    "truncated": true
+  },
+  {
+    "ticker": "CRM",
+    "description_preview": "Salesforce, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "CRNX",
+    "description_preview": "Crinetics Pharmac",
+    "truncated": true
+  },
+  {
+    "ticker": "CRSR",
+    "description_preview": "Corsair Gaming, I",
+    "truncated": true
+  },
+  {
+    "ticker": "CRVS",
+    "description_preview": "Corvus Pharmaceut",
+    "truncated": true
+  },
+  {
+    "ticker": "CRWD",
+    "description_preview": "CrowdStrike Holdi",
+    "truncated": true
+  },
+  {
+    "ticker": "CRWV",
+    "description_preview": "CoreWeave is a sp",
+    "truncated": true
+  },
+  {
+    "ticker": "CSAN",
+    "description_preview": "Cosan S.A. is a h",
+    "truncated": true
+  },
+  {
+    "ticker": "CSGP",
+    "description_preview": "CoStar Group is a",
+    "truncated": true
+  },
+  {
+    "ticker": "CSIQ",
+    "description_preview": "Canadian Solar In",
+    "truncated": true
+  },
+  {
+    "ticker": "CSTL",
+    "description_preview": "Castle Bioscience",
+    "truncated": true
+  },
+  {
+    "ticker": "CTGO",
+    "description_preview": "Contango ORE, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "CTKB",
+    "description_preview": "Cytek Biosciences",
+    "truncated": true
+  },
+  {
+    "ticker": "CTMX",
+    "description_preview": "CytomX Therapeuti",
+    "truncated": true
+  },
+  {
+    "ticker": "CTNM",
+    "description_preview": "Contineum Therape",
+    "truncated": true
+  },
+  {
+    "ticker": "CTOS",
+    "description_preview": "Custom Truck One",
+    "truncated": true
+  },
+  {
+    "ticker": "CUBI",
+    "description_preview": "Customers Bancorp",
+    "truncated": true
+  },
+  {
+    "ticker": "CUK",
+    "description_preview": "Carnival Corporat",
+    "truncated": true
+  },
+  {
+    "ticker": "CVLG",
+    "description_preview": "Covenant Logistic",
+    "truncated": true
+  },
+  {
+    "ticker": "CVNA",
+    "description_preview": "Carvana Co. opera",
+    "truncated": true
+  },
+  {
+    "ticker": "CWBC",
+    "description_preview": "Community West Ba",
+    "truncated": true
+  },
+  {
+    "ticker": "CWST",
+    "description_preview": "Casella Waste Sys",
+    "truncated": true
+  },
+  {
+    "ticker": "CXM",
+    "description_preview": "Sprinklr, Inc. pr",
+    "truncated": true
+  },
+  {
+    "ticker": "DASH",
+    "description_preview": "DoorDash's missio",
+    "truncated": true
+  },
+  {
+    "ticker": "DAVE",
+    "description_preview": "Dave Inc. is a mo",
+    "truncated": true
+  },
+  {
+    "ticker": "DAY",
+    "description_preview": "Dayforce, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "DBRG",
+    "description_preview": "DigitalBridge Gro",
+    "truncated": true
+  },
+  {
+    "ticker": "DBX",
+    "description_preview": "Dropbox, Inc. pro",
+    "truncated": true
+  },
+  {
+    "ticker": "DCOM",
+    "description_preview": "Dime Community Ba",
+    "truncated": true
+  },
+  {
+    "ticker": "DDD",
+    "description_preview": "3D Systems Corpor",
+    "truncated": true
+  },
+  {
+    "ticker": "DDI",
+    "description_preview": "The company is a",
+    "truncated": true
+  },
+  {
+    "ticker": "DDOG",
+    "description_preview": "Datadog is an obs",
+    "truncated": true
+  },
+  {
+    "ticker": "DDS",
+    "description_preview": "Dillard's, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "DEI",
+    "description_preview": "Douglas Emmett, I",
+    "truncated": true
+  },
+  {
+    "ticker": "DELL",
+    "description_preview": "Dell Technologies",
+    "truncated": true
+  },
+  {
+    "ticker": "DFH",
+    "description_preview": "Dream Finders Hom",
+    "truncated": true
+  },
+  {
+    "ticker": "ROAD",
+    "description_preview": "Construction Part",
+    "truncated": true
+  },
+  {
+    "ticker": "DGNX",
+    "description_preview": "Diginex is a tech",
+    "truncated": true
+  },
+  {
+    "ticker": "DH",
+    "description_preview": "Definitive Health",
+    "truncated": true
+  },
+  {
+    "ticker": "DHR",
+    "description_preview": "Danaher Corporati",
+    "truncated": true
+  },
+  {
+    "ticker": "DKNG",
+    "description_preview": "DraftKings is a d",
+    "truncated": true
+  },
+  {
+    "ticker": "DKS",
+    "description_preview": "DICK'S Sporting G",
+    "truncated": true
+  },
+  {
+    "ticker": "DLB",
+    "description_preview": "Dolby Laboratorie",
+    "truncated": true
+  },
+  {
+    "ticker": "DLO",
+    "description_preview": "DLocal Limited si",
+    "truncated": true
+  },
+  {
+    "ticker": "DMLP",
+    "description_preview": "Dorchester Minera",
+    "truncated": true
+  },
+  {
+    "ticker": "DNA",
+    "description_preview": "Ginkgo Bioworks o",
+    "truncated": true
+  },
+  {
+    "ticker": "DNLI",
+    "description_preview": "Denali Therapeuti",
+    "truncated": true
+  },
+  {
+    "ticker": "DOCS",
+    "description_preview": "Doximity is a dig",
+    "truncated": true
+  },
+  {
+    "ticker": "DORM",
+    "description_preview": "Dorman Products,",
+    "truncated": true
+  },
+  {
+    "ticker": "DOV",
+    "description_preview": "Dover Corporation",
+    "truncated": true
+  },
+  {
+    "ticker": "DRH",
+    "description_preview": "DiamondRock Hospi",
+    "truncated": true
+  },
+  {
+    "ticker": "DRUG",
+    "description_preview": "The provided docu",
+    "truncated": true
+  },
+  {
+    "ticker": "DSGN",
+    "description_preview": "Design Therapeuti",
+    "truncated": true
+  },
+  {
+    "ticker": "DSP",
+    "description_preview": "Viant Technology",
+    "truncated": true
+  },
+  {
+    "ticker": "DT",
+    "description_preview": "Dynatrace provide",
+    "truncated": true
+  },
+  {
+    "ticker": "SLDB",
+    "description_preview": "Solid Biosciences",
+    "truncated": true
+  },
+  {
+    "ticker": "RCL",
+    "description_preview": "Royal Caribbean C",
+    "truncated": true
+  },
+  {
+    "ticker": "ROKU",
+    "description_preview": "Roku is a TV stre",
+    "truncated": true
+  },
+  {
+    "ticker": "ROL",
+    "description_preview": "Rollins, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "SLG",
+    "description_preview": "SL Green Realty C",
+    "truncated": true
+  },
+  {
+    "ticker": "ROOT",
+    "description_preview": "Root, Inc. is a t",
+    "truncated": true
+  },
+  {
+    "ticker": "FOA",
+    "description_preview": "Finance of Americ",
+    "truncated": true
+  },
+  {
+    "ticker": "STOK",
+    "description_preview": "Stoke Therapeutic",
+    "truncated": true
+  },
+  {
+    "ticker": "RPAY",
+    "description_preview": "Repay Holdings Co",
+    "truncated": true
+  },
+  {
+    "ticker": "RPM",
+    "description_preview": "RPM International",
+    "truncated": true
+  },
+  {
+    "ticker": "RPRX",
+    "description_preview": "Royalty Pharma pl",
+    "truncated": true
+  },
+  {
+    "ticker": "REAX",
+    "description_preview": "The Real Brokerag",
+    "truncated": true
+  },
+  {
+    "ticker": "GETY",
+    "description_preview": "Getty Images Hold",
+    "truncated": true
+  },
+  {
+    "ticker": "EVGO",
+    "description_preview": "EVgo Inc. is a pu",
+    "truncated": true
+  },
+  {
+    "ticker": "RR",
+    "description_preview": "Richtech Robotics",
+    "truncated": true
+  },
+  {
+    "ticker": "SLP",
+    "description_preview": "Simulations Plus,",
+    "truncated": true
+  },
+  {
+    "ticker": "RRBI",
+    "description_preview": "Red River Bancsha",
+    "truncated": true
+  },
+  {
+    "ticker": "SLS",
+    "description_preview": "SELLAS Life Scien",
+    "truncated": true
+  },
+  {
+    "ticker": "EYE",
+    "description_preview": "National Vision H",
+    "truncated": true
+  },
+  {
+    "ticker": "RRR",
+    "description_preview": "Red Rock Resorts,",
+    "truncated": true
+  },
+  {
+    "ticker": "RSI",
+    "description_preview": "Rush Street Inter",
+    "truncated": true
+  },
+  {
+    "ticker": "FET",
+    "description_preview": "Forum Energy Tech",
+    "truncated": true
+  },
+  {
+    "ticker": "RSVR",
+    "description_preview": "Reservoir Media,",
+    "truncated": true
+  },
+  {
+    "ticker": "SMA",
+    "description_preview": "SmartStop Self St",
+    "truncated": true
+  },
+  {
+    "ticker": "FIVE",
+    "description_preview": "Five Below is a h",
+    "truncated": true
+  },
+  {
+    "ticker": "RTAC",
+    "description_preview": "Renatus Tactical",
+    "truncated": true
+  },
+  {
+    "ticker": "SMBC",
+    "description_preview": "Southern Missouri",
+    "truncated": true
+  },
+  {
+    "ticker": "STRC",
+    "description_preview": "SRI/Surgical Expr",
+    "truncated": true
+  },
+  {
+    "ticker": "RUM",
+    "description_preview": "Rumble Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "SMBK",
+    "description_preview": "SmartFinancial, I",
+    "truncated": true
+  },
+  {
+    "ticker": "FOUR",
+    "description_preview": "Shift4 Payments,",
+    "truncated": true
+  },
+  {
+    "ticker": "RUN",
+    "description_preview": "Sunrun Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "RUSHA",
+    "description_preview": "Rush Enterprises,",
+    "truncated": true
+  },
+  {
+    "ticker": "SMCI",
+    "description_preview": "Super Micro Compu",
+    "truncated": true
+  },
+  {
+    "ticker": "RVLV",
+    "description_preview": "REVOLVE Group, In",
+    "truncated": true
+  },
+  {
+    "ticker": "SMG",
+    "description_preview": "The Scotts Miracl",
+    "truncated": true
+  },
+  {
+    "ticker": "FSTR",
+    "description_preview": "L.B. Foster Compa",
+    "truncated": true
+  },
+  {
+    "ticker": "SMP",
+    "description_preview": "Standard Motor Pr",
+    "truncated": true
+  },
+  {
+    "ticker": "RWAY",
+    "description_preview": "Runway Growth Fin",
+    "truncated": true
+  },
+  {
+    "ticker": "RWT",
+    "description_preview": "Redwood Trust, In",
+    "truncated": true
+  },
+  {
+    "ticker": "GCO",
+    "description_preview": "Genesco Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "SMRT",
+    "description_preview": "SmartRent is an e",
+    "truncated": true
+  },
+  {
+    "ticker": "RXRX",
+    "description_preview": "Recursion Pharmac",
+    "truncated": true
+  },
+  {
+    "ticker": "RYAAY",
+    "description_preview": "Ryanair Holdings",
+    "truncated": true
+  },
+  {
+    "ticker": "RGNX",
+    "description_preview": "REGENXBIO is a cl",
+    "truncated": true
+  },
+  {
+    "ticker": "TEAM",
+    "description_preview": "Atlassian Corpora",
+    "truncated": true
+  },
+  {
+    "ticker": "SN",
+    "description_preview": "SharkNinja, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "RYAN",
+    "description_preview": "Ryan Specialty is",
+    "truncated": true
+  },
+  {
+    "ticker": "SNAP",
+    "description_preview": "Snap Inc. is a te",
+    "truncated": true
+  },
+  {
+    "ticker": "STWD",
+    "description_preview": "Starwood Property",
+    "truncated": true
+  },
+  {
+    "ticker": "TAP",
+    "description_preview": "Molson Coors Beve",
+    "truncated": true
+  },
+  {
+    "ticker": "S",
+    "description_preview": "SentinelOne is a",
+    "truncated": true
+  },
+  {
+    "ticker": "SA",
+    "description_preview": "Seabridge Gold In",
+    "truncated": true
+  },
+  {
+    "ticker": "STZ",
+    "description_preview": "Constellation Bra",
+    "truncated": true
+  },
+  {
+    "ticker": "SAFE",
+    "description_preview": "Safehold Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "TARS",
+    "description_preview": "Tarsus Pharmaceut",
+    "truncated": true
+  },
+  {
+    "ticker": "SAH",
+    "description_preview": "Sonic Automotive,",
+    "truncated": true
+  },
+  {
+    "ticker": "SNDR",
+    "description_preview": "Schneider Nationa",
+    "truncated": true
+  },
+  {
+    "ticker": "SUI",
+    "description_preview": "Sun Communities,",
+    "truncated": true
+  },
+  {
+    "ticker": "TASK",
+    "description_preview": "TaskUs, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "HBNB",
+    "description_preview": "Hotel101 Global H",
+    "truncated": true
+  },
+  {
+    "ticker": "HD",
+    "description_preview": "The Home Depot is",
+    "truncated": true
+  },
+  {
+    "ticker": "SAIL",
+    "description_preview": "SailPoint, Inc. d",
+    "truncated": true
+  },
+  {
+    "ticker": "SAM",
+    "description_preview": "The Boston Beer C",
+    "truncated": true
+  },
+  {
+    "ticker": "SANA",
+    "description_preview": "Sana Biotechnolog",
+    "truncated": true
+  },
+  {
+    "ticker": "SANM",
+    "description_preview": "Sanmina Corporati",
+    "truncated": true
+  },
+  {
+    "ticker": "SNN",
+    "description_preview": "Smith & Nephew is",
+    "truncated": true
+  },
+  {
+    "ticker": "SAR",
+    "description_preview": "Saratoga Investme",
+    "truncated": true
+  },
+  {
+    "ticker": "SNOW",
+    "description_preview": "Snowflake Inc. de",
+    "truncated": true
+  },
+  {
+    "ticker": "SNPS",
+    "description_preview": "Synopsys, Inc. pr",
+    "truncated": true
+  },
+  {
+    "ticker": "SATL",
+    "description_preview": "Satellogic Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "SATS",
+    "description_preview": "EchoStar Corporat",
+    "truncated": true
+  },
+  {
+    "ticker": "SBAC",
+    "description_preview": "SBA Communication",
+    "truncated": true
+  },
+  {
+    "ticker": "SUPN",
+    "description_preview": "Supernus Pharmace",
+    "truncated": true
+  },
+  {
+    "ticker": "SBC",
+    "description_preview": "SBC Medical Group",
+    "truncated": true
+  },
+  {
+    "ticker": "SOC",
+    "description_preview": "Sable Offshore Co",
+    "truncated": true
+  },
+  {
+    "ticker": "SOHU",
+    "description_preview": "Sohu.com Limited",
+    "truncated": true
+  },
+  {
+    "ticker": "SBGI",
+    "description_preview": "Sinclair, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "SUPX",
+    "description_preview": "SuperX AI Technol",
+    "truncated": true
+  },
+  {
+    "ticker": "SBRA",
+    "description_preview": "Sabra Health Care",
+    "truncated": true
+  },
+  {
+    "ticker": "SOPH",
+    "description_preview": "SOPHiA GENETICS i",
+    "truncated": true
+  },
+  {
+    "ticker": "SOS",
+    "description_preview": "SOS Limited is an",
+    "truncated": true
+  },
+  {
+    "ticker": "IRTC",
+    "description_preview": "iRhythm Technolog",
+    "truncated": true
+  },
+  {
+    "ticker": "SCHW",
+    "description_preview": "The Charles Schwa",
+    "truncated": true
+  },
+  {
+    "ticker": "SOUN",
+    "description_preview": "SoundHound AI, In",
+    "truncated": true
+  },
+  {
+    "ticker": "SPFI",
+    "description_preview": "South Plains Fina",
+    "truncated": true
+  },
+  {
+    "ticker": "SCM",
+    "description_preview": "Stellus Capital I",
+    "truncated": true
+  },
+  {
+    "ticker": "SPG",
+    "description_preview": "Simon Property Gr",
+    "truncated": true
+  },
+  {
+    "ticker": "SCSC",
+    "description_preview": "ScanSource, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "SPHR",
+    "description_preview": "Sphere Entertainm",
+    "truncated": true
+  },
+  {
+    "ticker": "SDGR",
+    "description_preview": "Schrödinger, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "SPIR",
+    "description_preview": "Spire Global, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "SDHC",
+    "description_preview": "Smith Douglas Hom",
+    "truncated": true
+  },
+  {
+    "ticker": "TDG",
+    "description_preview": "TransDigm Group i",
+    "truncated": true
+  },
+  {
+    "ticker": "SPRY",
+    "description_preview": "ARS Pharmaceutica",
+    "truncated": true
+  },
+  {
+    "ticker": "SEI",
+    "description_preview": "Solaris Energy In",
+    "truncated": true
+  },
+  {
+    "ticker": "SPT",
+    "description_preview": "Sprout Social, In",
+    "truncated": true
+  },
+  {
+    "ticker": "SEIC",
+    "description_preview": "SEI Investments C",
+    "truncated": true
+  },
+  {
+    "ticker": "SEM",
+    "description_preview": "Select Medical Ho",
+    "truncated": true
+  },
+  {
+    "ticker": "SEMR",
+    "description_preview": "Semrush Holdings,",
+    "truncated": true
+  },
+  {
+    "ticker": "TBLA",
+    "description_preview": "Taboola is a tech",
+    "truncated": true
+  },
+  {
+    "ticker": "SERV",
+    "description_preview": "Serve Robotics In",
+    "truncated": true
+  },
+  {
+    "ticker": "SRCE",
+    "description_preview": "1st Source Corpor",
+    "truncated": true
+  },
+  {
+    "ticker": "SES",
+    "description_preview": "SES AI Corporatio",
+    "truncated": true
+  },
+  {
+    "ticker": "SEZL",
+    "description_preview": "Sezzle Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "TFIN",
+    "description_preview": "Triumph Financial",
+    "truncated": true
+  },
+  {
+    "ticker": "LWAY",
+    "description_preview": "Lifeway Foods, In",
+    "truncated": true
+  },
+  {
+    "ticker": "SFBS",
+    "description_preview": "ServisFirst Bancs",
+    "truncated": true
+  },
+  {
+    "ticker": "SFIX",
+    "description_preview": "Stitch Fix is an",
+    "truncated": true
+  },
+  {
+    "ticker": "MAR",
+    "description_preview": "Marriott Internat",
+    "truncated": true
+  },
+  {
+    "ticker": "TITN",
+    "description_preview": "Titan Machinery I",
+    "truncated": true
+  },
+  {
+    "ticker": "SFST",
+    "description_preview": "Southern First Ba",
+    "truncated": true
+  },
+  {
+    "ticker": "SSB",
+    "description_preview": "SouthState Corpor",
+    "truncated": true
+  },
+  {
+    "ticker": "SG",
+    "description_preview": "Sweetgreen, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "SGHT",
+    "description_preview": "Sight Sciences, I",
+    "truncated": true
+  },
+  {
+    "ticker": "SSNC",
+    "description_preview": "SS&C Technologies",
+    "truncated": true
+  },
+  {
+    "ticker": "META",
+    "description_preview": "Meta Platforms, I",
+    "truncated": true
+  },
+  {
+    "ticker": "SSTK",
+    "description_preview": "Shutterstock, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "SSYS",
+    "description_preview": "Stratasys is a gl",
+    "truncated": true
+  },
+  {
+    "ticker": "TDS",
+    "description_preview": "Telephone and Dat",
+    "truncated": true
+  },
+  {
+    "ticker": "SHCO",
+    "description_preview": "Soho House & Co (",
+    "truncated": true
+  },
+  {
+    "ticker": "STAG",
+    "description_preview": "STAG Industrial,",
+    "truncated": true
+  },
+  {
+    "ticker": "SYK",
+    "description_preview": "Stryker Corporati",
+    "truncated": true
+  },
+  {
+    "ticker": "STC",
+    "description_preview": "Stewart Informati",
+    "truncated": true
+  },
+  {
+    "ticker": "MSFT",
+    "description_preview": "Microsoft is a te",
+    "truncated": true
+  },
+  {
+    "ticker": "MSGE",
+    "description_preview": "Madison Square Ga",
+    "truncated": true
+  },
+  {
+    "ticker": "SHOO",
+    "description_preview": "Steven Madden, Lt",
+    "truncated": true
+  },
+  {
+    "ticker": "STE",
+    "description_preview": "STERIS plc is a g",
+    "truncated": true
+  },
+  {
+    "ticker": "SYM",
+    "description_preview": "Symbotic Inc. dev",
+    "truncated": true
+  },
+  {
+    "ticker": "TDUP",
+    "description_preview": "ThredUp Inc. oper",
+    "truncated": true
+  },
+  {
+    "ticker": "TECX",
+    "description_preview": "Tectonic Therapeu",
+    "truncated": true
+  },
+  {
+    "ticker": "TEI",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "SHOP",
+    "description_preview": "Shopify is a glob",
+    "truncated": true
+  },
+  {
+    "ticker": "STEL",
+    "description_preview": "Stellar Bancorp,",
+    "truncated": true
+  },
+  {
+    "ticker": "TEF",
+    "description_preview": "Telefónica, S.A.",
+    "truncated": true
+  },
+  {
+    "ticker": "STEP",
+    "description_preview": "StepStone Group I",
+    "truncated": true
+  },
+  {
+    "ticker": "DUOL",
+    "description_preview": "Duolingo, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "TCBX",
+    "description_preview": "Third Coast Bancs",
+    "truncated": true
+  },
+  {
+    "ticker": "SIBN",
+    "description_preview": "SI-BONE, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "STEX",
+    "description_preview": "BioSig Technologi",
+    "truncated": true
+  },
+  {
+    "ticker": "DNTH",
+    "description_preview": "Dianthus Therapeu",
+    "truncated": true
+  },
+  {
+    "ticker": "SIFY",
+    "description_preview": "Sify Technologies",
+    "truncated": true
+  },
+  {
+    "ticker": "STGW",
+    "description_preview": "Stagwell Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "ARDC",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "AVK",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "CCD",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "CHW",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "CRF",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "CSQ",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "CHI",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "CHY",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "CLM",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "DXYZ",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "ADC",
+    "description_preview": "Agree Realty Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "EPAM",
+    "description_preview": "EPAM Systems, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "EPD",
+    "description_preview": "Enterprise Produc",
+    "truncated": true
+  },
+  {
+    "ticker": "ESTC",
+    "description_preview": "Elastic, the Sear",
+    "truncated": true
+  },
+  {
+    "ticker": "EVH",
+    "description_preview": "Evolent is a comp",
+    "truncated": true
+  },
+  {
+    "ticker": "EVR",
+    "description_preview": "Evercore is an in",
+    "truncated": true
+  },
+  {
+    "ticker": "EXPI",
+    "description_preview": "eXp World Holding",
+    "truncated": true
+  },
+  {
+    "ticker": "FDMT",
+    "description_preview": "4D Molecular Ther",
+    "truncated": true
+  },
+  {
+    "ticker": "FLGT",
+    "description_preview": "Fulgent Genetics,",
+    "truncated": true
+  },
+  {
+    "ticker": "FLWS",
+    "description_preview": "1-800-FLOWERS.COM",
+    "truncated": true
+  },
+  {
+    "ticker": "FOX",
+    "description_preview": "Fox Corporation i",
+    "truncated": true
+  },
+  {
+    "ticker": "FOXA",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "FPH",
+    "description_preview": "Five Point Holdin",
+    "truncated": true
+  },
+  {
+    "ticker": "FRHC",
+    "description_preview": "Freedom Holding C",
+    "truncated": true
+  },
+  {
+    "ticker": "FSLY",
+    "description_preview": "Fastly provides a",
+    "truncated": true
+  },
+  {
+    "ticker": "FUTU",
+    "description_preview": "Futu Holdings Lim",
+    "truncated": true
+  },
+  {
+    "ticker": "FTNT",
+    "description_preview": "Fortinet is a cyb",
+    "truncated": true
+  },
+  {
+    "ticker": "FVRR",
+    "description_preview": "Fiverr Internatio",
+    "truncated": true
+  },
+  {
+    "ticker": "GAP",
+    "description_preview": "The Gap, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "GBLI",
+    "description_preview": "Global Indemnity",
+    "truncated": true
+  },
+  {
+    "ticker": "GDRX",
+    "description_preview": "GoodRx Holdings,",
+    "truncated": true
+  },
+  {
+    "ticker": "GDS",
+    "description_preview": "GDS Holdings Limi",
+    "truncated": true
+  },
+  {
+    "ticker": "GEO",
+    "description_preview": "The GEO Group, In",
+    "truncated": true
+  },
+  {
+    "ticker": "GFI",
+    "description_preview": "Gold Fields is a",
+    "truncated": true
+  },
+  {
+    "ticker": "GIG",
+    "description_preview": "GigCapital7 Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "GIII",
+    "description_preview": "G-III Apparel Gro",
+    "truncated": true
+  },
+  {
+    "ticker": "GLOO",
+    "description_preview": "Gloo Holdings, In",
+    "truncated": true
+  },
+  {
+    "ticker": "GLP",
+    "description_preview": "Global Partners L",
+    "truncated": true
+  },
+  {
+    "ticker": "GOOG",
+    "description_preview": "Alphabet Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "GOOGL",
+    "description_preview": "Alphabet Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "GOTU",
+    "description_preview": "Gaotu Techedu Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "GPRK",
+    "description_preview": "GeoPark is an ind",
+    "truncated": true
+  },
+  {
+    "ticker": "GRAB",
+    "description_preview": "The company, Grab",
+    "truncated": true
+  },
+  {
+    "ticker": "GRBK",
+    "description_preview": "Green Brick Partn",
+    "truncated": true
+  },
+  {
+    "ticker": "GRMN",
+    "description_preview": "Garmin Ltd. and i",
+    "truncated": true
+  },
+  {
+    "ticker": "GSHD",
+    "description_preview": "Goosehead Insuran",
+    "truncated": true
+  },
+  {
+    "ticker": "GTLB",
+    "description_preview": "GitLab Inc. creat",
+    "truncated": true
+  },
+  {
+    "ticker": "GTM",
+    "description_preview": "ZoomInfo Technolo",
+    "truncated": true
+  },
+  {
+    "ticker": "HIMS",
+    "description_preview": "Hims & Hers Healt",
+    "truncated": true
+  },
+  {
+    "ticker": "HOMB",
+    "description_preview": "Home BancShares,",
+    "truncated": true
+  },
+  {
+    "ticker": "HOOD",
+    "description_preview": "Robinhood Markets",
+    "truncated": true
+  },
+  {
+    "ticker": "HUBS",
+    "description_preview": "HubSpot, Inc. pro",
+    "truncated": true
+  },
+  {
+    "ticker": "HUT",
+    "description_preview": "Hut 8 is an energ",
+    "truncated": true
+  },
+  {
+    "ticker": "HYLN",
+    "description_preview": "Hyliion Holdings",
+    "truncated": true
+  },
+  {
+    "ticker": "IBKR",
+    "description_preview": "Interactive Broke",
+    "truncated": true
+  },
+  {
+    "ticker": "IBRX",
+    "description_preview": "ImmunityBio, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "ICE",
+    "description_preview": "Intercontinental",
+    "truncated": true
+  },
+  {
+    "ticker": "IDT",
+    "description_preview": "IDT Corporation p",
+    "truncated": true
+  },
+  {
+    "ticker": "IEP",
+    "description_preview": "Icahn Enterprises",
+    "truncated": true
+  },
+  {
+    "ticker": "INFY",
+    "description_preview": "Infosys Limited i",
+    "truncated": true
+  },
+  {
+    "ticker": "IOT",
+    "description_preview": "Samsara Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "IPAR",
+    "description_preview": "Interparfums, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "ITUB",
+    "description_preview": "Itaú Unibanco Hol",
+    "truncated": true
+  },
+  {
+    "ticker": "JBS",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "JD",
+    "description_preview": "JD.com, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "JMIA",
+    "description_preview": "Jumia Technologie",
+    "truncated": true
+  },
+  {
+    "ticker": "JOBY",
+    "description_preview": "Joby Aviation, In",
+    "truncated": true
+  },
+  {
+    "ticker": "HPP",
+    "description_preview": "The company is a",
+    "truncated": true
+  },
+  {
+    "ticker": "JOUT",
+    "description_preview": "Johnson Outdoors",
+    "truncated": true
+  },
+  {
+    "ticker": "JOYY",
+    "description_preview": "JOYY Inc. is a gl",
+    "truncated": true
+  },
+  {
+    "ticker": "KKR",
+    "description_preview": "KKR & Co. Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "KLAR",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "KMTS",
+    "description_preview": "Kestra Medical Te",
+    "truncated": true
+  },
+  {
+    "ticker": "KNX",
+    "description_preview": "Knight-Swift Tran",
+    "truncated": true
+  },
+  {
+    "ticker": "KRYS",
+    "description_preview": "Krystal Biotech,",
+    "truncated": true
+  },
+  {
+    "ticker": "LDI",
+    "description_preview": "loanDepot, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "LEVI",
+    "description_preview": "Levi Strauss & Co",
+    "truncated": true
+  },
+  {
+    "ticker": "LGIH",
+    "description_preview": "LGI Homes, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "LILA",
+    "description_preview": "Liberty Latin Ame",
+    "truncated": true
+  },
+  {
+    "ticker": "LMND",
+    "description_preview": "Lemonade, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "LYEL",
+    "description_preview": "Lyell Immunopharm",
+    "truncated": true
+  },
+  {
+    "ticker": "LYFT",
+    "description_preview": "Lyft, Inc. operat",
+    "truncated": true
+  },
+  {
+    "ticker": "MBLY",
+    "description_preview": "Mobileye Global I",
+    "truncated": true
+  },
+  {
+    "ticker": "MBX",
+    "description_preview": "MBX Biosciences,",
+    "truncated": true
+  },
+  {
+    "ticker": "MCB",
+    "description_preview": "Metropolitan Bank",
+    "truncated": true
+  },
+  {
+    "ticker": "MDB",
+    "description_preview": "MongoDB is a deve",
+    "truncated": true
+  },
+  {
+    "ticker": "MELI",
+    "description_preview": "MercadoLibre, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "MFIC",
+    "description_preview": "MidCap Financial",
+    "truncated": true
+  },
+  {
+    "ticker": "MGPI",
+    "description_preview": "MGP Ingredients,",
+    "truncated": true
+  },
+  {
+    "ticker": "MMI",
+    "description_preview": "Marcus & Millicha",
+    "truncated": true
+  },
+  {
+    "ticker": "MMYT",
+    "description_preview": "MakeMyTrip Limite",
+    "truncated": true
+  },
+  {
+    "ticker": "MNDY",
+    "description_preview": "monday.com provid",
+    "truncated": true
+  },
+  {
+    "ticker": "MNSO",
+    "description_preview": "MINISO Group Hold",
+    "truncated": true
+  },
+  {
+    "ticker": "MNTN",
+    "description_preview": "MNTN, Inc. is a s",
+    "truncated": true
+  },
+  {
+    "ticker": "MORN",
+    "description_preview": "Morningstar, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "MPW",
+    "description_preview": "Medical Propertie",
+    "truncated": true
+  },
+  {
+    "ticker": "MSGS",
+    "description_preview": "Madison Square Ga",
+    "truncated": true
+  },
+  {
+    "ticker": "NVTS",
+    "description_preview": "Navitas Semicondu",
+    "truncated": true
+  },
+  {
+    "ticker": "MSIF",
+    "description_preview": "MSC Income Fund,",
+    "truncated": true
+  },
+  {
+    "ticker": "MSM",
+    "description_preview": "MSC Industrial Di",
+    "truncated": true
+  },
+  {
+    "ticker": "MSTR",
+    "description_preview": "MicroStrategy is",
+    "truncated": true
+  },
+  {
+    "ticker": "MTDR",
+    "description_preview": "Matador Resources",
+    "truncated": true
+  },
+  {
+    "ticker": "MTH",
+    "description_preview": "Meritage Homes Co",
+    "truncated": true
+  },
+  {
+    "ticker": "MTZ",
+    "description_preview": "MasTec, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "TEM",
+    "description_preview": "Tempus AI, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "MUX",
+    "description_preview": "McEwen Mining Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "MVST",
+    "description_preview": "Microvast Holding",
+    "truncated": true
+  },
+  {
+    "ticker": "SILA",
+    "description_preview": "Sila Realty Trust",
+    "truncated": true
+  },
+  {
+    "ticker": "NAGE",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "NAMS",
+    "description_preview": "NewAmsterdam Phar",
+    "truncated": true
+  },
+  {
+    "ticker": "MXL",
+    "description_preview": "MaxLinear, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "MUR",
+    "description_preview": "Murphy Oil Corpor",
+    "truncated": true
+  },
+  {
+    "ticker": "NBHC",
+    "description_preview": "National Bank Hol",
+    "truncated": true
+  },
+  {
+    "ticker": "NBIX",
+    "description_preview": "Neurocrine Biosci",
+    "truncated": true
+  },
+  {
+    "ticker": "NC",
+    "description_preview": "NACCO Industries,",
+    "truncated": true
+  },
+  {
+    "ticker": "NCDL",
+    "description_preview": "Nuveen Churchill",
+    "truncated": true
+  },
+  {
+    "ticker": "NCNO",
+    "description_preview": "nCino provides a",
+    "truncated": true
+  },
+  {
+    "ticker": "NEGG",
+    "description_preview": "Newegg Commerce,",
+    "truncated": true
+  },
+  {
+    "ticker": "NESR",
+    "description_preview": "National Energy S",
+    "truncated": true
+  },
+  {
+    "ticker": "NET",
+    "description_preview": "Cloudflare is a g",
+    "truncated": true
+  },
+  {
+    "ticker": "NEU",
+    "description_preview": "NewMarket Corpora",
+    "truncated": true
+  },
+  {
+    "ticker": "NEWT",
+    "description_preview": "NewtekOne, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "NFE",
+    "description_preview": "New Fortress Ener",
+    "truncated": true
+  },
+  {
+    "ticker": "NFLX",
+    "description_preview": "Netflix, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "NGEN",
+    "description_preview": "The provided docu",
+    "truncated": true
+  },
+  {
+    "ticker": "NGVC",
+    "description_preview": "Natural Grocers i",
+    "truncated": true
+  },
+  {
+    "ticker": "NHI",
+    "description_preview": "National Health I",
+    "truncated": true
+  },
+  {
+    "ticker": "NIC",
+    "description_preview": "Nicolet Bankshare",
+    "truncated": true
+  },
+  {
+    "ticker": "NKE",
+    "description_preview": "NIKE, Inc.'s main",
+    "truncated": true
+  },
+  {
+    "ticker": "NMFC",
+    "description_preview": "New Mountain Fina",
+    "truncated": true
+  },
+  {
+    "ticker": "NMIH",
+    "description_preview": "NMI Holdings, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "NMRA",
+    "description_preview": "Neumora Therapeut",
+    "truncated": true
+  },
+  {
+    "ticker": "NNE",
+    "description_preview": "NANO Nuclear Ener",
+    "truncated": true
+  },
+  {
+    "ticker": "NNI",
+    "description_preview": "Nelnet is a diver",
+    "truncated": true
+  },
+  {
+    "ticker": "NOAH",
+    "description_preview": "Noah Holdings Lim",
+    "truncated": true
+  },
+  {
+    "ticker": "NOMD",
+    "description_preview": "Nomad Foods Limit",
+    "truncated": true
+  },
+  {
+    "ticker": "NOW",
+    "description_preview": "ServiceNow provid",
+    "truncated": true
+  },
+  {
+    "ticker": "NPB",
+    "description_preview": "Northpointe Bancs",
+    "truncated": true
+  },
+  {
+    "ticker": "NPWR",
+    "description_preview": "NET Power is an e",
+    "truncated": true
+  },
+  {
+    "ticker": "NRC",
+    "description_preview": "National Research",
+    "truncated": true
+  },
+  {
+    "ticker": "NRDS",
+    "description_preview": "NerdWallet, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "NRGV",
+    "description_preview": "Energy Vault Hold",
+    "truncated": true
+  },
+  {
+    "ticker": "NSA",
+    "description_preview": "National Storage",
+    "truncated": true
+  },
+  {
+    "ticker": "NSIT",
+    "description_preview": "Insight Enterpris",
+    "truncated": true
+  },
+  {
+    "ticker": "NSP",
+    "description_preview": "Insperity, Inc. p",
+    "truncated": true
+  },
+  {
+    "ticker": "NSSC",
+    "description_preview": "NAPCO Security Te",
+    "truncated": true
+  },
+  {
+    "ticker": "NTB",
+    "description_preview": "The Bank of N.T.",
+    "truncated": true
+  },
+  {
+    "ticker": "NTCT",
+    "description_preview": "NetScout Systems,",
+    "truncated": true
+  },
+  {
+    "ticker": "NTES",
+    "description_preview": "NetEase is a tech",
+    "truncated": true
+  },
+  {
+    "ticker": "NTRA",
+    "description_preview": "Natera, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "NUS",
+    "description_preview": "Nu Skin Enterpris",
+    "truncated": true
+  },
+  {
+    "ticker": "NUTX",
+    "description_preview": "Nutex Health Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "NUVB",
+    "description_preview": "Nuvation Bio Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "NUVL",
+    "description_preview": "Nuvalent, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "NVDA",
+    "description_preview": "NVIDIA is a full-",
+    "truncated": true
+  },
+  {
+    "ticker": "NWSA",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "NXDR",
+    "description_preview": "Nextdoor Holdings",
+    "truncated": true
+  },
+  {
+    "ticker": "NXRT",
+    "description_preview": "NexPoint Resident",
+    "truncated": true
+  },
+  {
+    "ticker": "NXST",
+    "description_preview": "Nexstar Media Gro",
+    "truncated": true
+  },
+  {
+    "ticker": "NXT",
+    "description_preview": "Nextracker Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "NYT",
+    "description_preview": "The New York Time",
+    "truncated": true
+  },
+  {
+    "ticker": "OBDC",
+    "description_preview": "Blue Owl Capital",
+    "truncated": true
+  },
+  {
+    "ticker": "OCGN",
+    "description_preview": "Ocugen, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "ODC",
+    "description_preview": "Oil-Dri Corporati",
+    "truncated": true
+  },
+  {
+    "ticker": "ODD",
+    "description_preview": "ODDITY TECH LTD.",
+    "truncated": true
+  },
+  {
+    "ticker": "ODFL",
+    "description_preview": "Old Dominion Frei",
+    "truncated": true
+  },
+  {
+    "ticker": "ONON",
+    "description_preview": "On Holding AG is",
+    "truncated": true
+  },
+  {
+    "ticker": "OKLO",
+    "description_preview": "Oklo Inc. is an e",
+    "truncated": true
+  },
+  {
+    "ticker": "OKTA",
+    "description_preview": "Okta, Inc. is an",
+    "truncated": true
+  },
+  {
+    "ticker": "ONTF",
+    "description_preview": "ON24, Inc. provid",
+    "truncated": true
+  },
+  {
+    "ticker": "OLMA",
+    "description_preview": "Olema is a clinic",
+    "truncated": true
+  },
+  {
+    "ticker": "OLP",
+    "description_preview": "One Liberty Prope",
+    "truncated": true
+  },
+  {
+    "ticker": "OMCL",
+    "description_preview": "Omnicell is a com",
+    "truncated": true
+  },
+  {
+    "ticker": "OMER",
+    "description_preview": "Omeros Corporatio",
+    "truncated": true
+  },
+  {
+    "ticker": "ONC",
+    "description_preview": "BeiGene is a glob",
+    "truncated": true
+  },
+  {
+    "ticker": "OPAL",
+    "description_preview": "OPAL Fuels Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "OPFI",
+    "description_preview": "OppFi is a specia",
+    "truncated": true
+  },
+  {
+    "ticker": "ORCL",
+    "description_preview": "Oracle Corporatio",
+    "truncated": true
+  },
+  {
+    "ticker": "OPLN",
+    "description_preview": "OPENLANE, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "OPTU",
+    "description_preview": "Altice USA, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "ORC",
+    "description_preview": "Orchid Island Cap",
+    "truncated": true
+  },
+  {
+    "ticker": "ORLY",
+    "description_preview": "O'Reilly Automoti",
+    "truncated": true
+  },
+  {
+    "ticker": "OS",
+    "description_preview": "OneStream provide",
+    "truncated": true
+  },
+  {
+    "ticker": "OSCR",
+    "description_preview": "Oscar Health is a",
+    "truncated": true
+  },
+  {
+    "ticker": "OSIS",
+    "description_preview": "OSI Systems, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "OTF",
+    "description_preview": "Blue Owl Technolo",
+    "truncated": true
+  },
+  {
+    "ticker": "OTLY",
+    "description_preview": "Oatly Group AB is",
+    "truncated": true
+  },
+  {
+    "ticker": "OUST",
+    "description_preview": "Ouster, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "OWL",
+    "description_preview": "Blue Owl Capital",
+    "truncated": true
+  },
+  {
+    "ticker": "OWLT",
+    "description_preview": "Owlet, Inc. provi",
+    "truncated": true
+  },
+  {
+    "ticker": "OZK",
+    "description_preview": "Bank of the Ozark",
+    "truncated": true
+  },
+  {
+    "ticker": "PAA",
+    "description_preview": "Plains All Americ",
+    "truncated": true
+  },
+  {
+    "ticker": "PACH",
+    "description_preview": "Pioneer Acquisiti",
+    "truncated": true
+  },
+  {
+    "ticker": "PACK",
+    "description_preview": "Ranpak is a provi",
+    "truncated": true
+  },
+  {
+    "ticker": "PACS",
+    "description_preview": "PACS Group, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "PAG",
+    "description_preview": "Penske Automotive",
+    "truncated": true
+  },
+  {
+    "ticker": "PAGP",
+    "description_preview": "Plains GP Holding",
+    "truncated": true
+  },
+  {
+    "ticker": "PAGS",
+    "description_preview": "The provided docu",
+    "truncated": true
+  },
+  {
+    "ticker": "PAHC",
+    "description_preview": "Phibro Animal Hea",
+    "truncated": true
+  },
+  {
+    "ticker": "PAM",
+    "description_preview": "Pampa Energía S.A",
+    "truncated": true
+  },
+  {
+    "ticker": "PANL",
+    "description_preview": "Based on the comp",
+    "truncated": true
+  },
+  {
+    "ticker": "PANW",
+    "description_preview": "Palo Alto Network",
+    "truncated": true
+  },
+  {
+    "ticker": "PATH",
+    "description_preview": "UiPath, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "PAX",
+    "description_preview": "Patria Investment",
+    "truncated": true
+  },
+  {
+    "ticker": "PAY",
+    "description_preview": "Paymentus Holding",
+    "truncated": true
+  },
+  {
+    "ticker": "PAYC",
+    "description_preview": "Paycom Software,",
+    "truncated": true
+  },
+  {
+    "ticker": "PBYI",
+    "description_preview": "Puma Biotechnolog",
+    "truncated": true
+  },
+  {
+    "ticker": "PCAR",
+    "description_preview": "PACCAR Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "PCB",
+    "description_preview": "PCB Bancorp is a",
+    "truncated": true
+  },
+  {
+    "ticker": "PCOR",
+    "description_preview": "Procore Technolog",
+    "truncated": true
+  },
+  {
+    "ticker": "PCTY",
+    "description_preview": "Paylocity is a cl",
+    "truncated": true
+  },
+  {
+    "ticker": "PCVX",
+    "description_preview": "Vaxcyte is a clin",
+    "truncated": true
+  },
+  {
+    "ticker": "PD",
+    "description_preview": "PagerDuty, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "PDD",
+    "description_preview": "PDD Holdings is a",
+    "truncated": true
+  },
+  {
+    "ticker": "PDFS",
+    "description_preview": "PDF Solutions, In",
+    "truncated": true
+  },
+  {
+    "ticker": "PEB",
+    "description_preview": "Pebblebrook Hotel",
+    "truncated": true
+  },
+  {
+    "ticker": "PECO",
+    "description_preview": "Phillips Edison &",
+    "truncated": true
+  },
+  {
+    "ticker": "PEGA",
+    "description_preview": "Pegasystems Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "PEN",
+    "description_preview": "Penumbra, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "PFGC",
+    "description_preview": "Performance Food",
+    "truncated": true
+  },
+  {
+    "ticker": "PFLT",
+    "description_preview": "PennantPark Float",
+    "truncated": true
+  },
+  {
+    "ticker": "PFSI",
+    "description_preview": "PennyMac Financia",
+    "truncated": true
+  },
+  {
+    "ticker": "PGY",
+    "description_preview": "Pagaya Technologi",
+    "truncated": true
+  },
+  {
+    "ticker": "PHAT",
+    "description_preview": "Phathom Pharmaceu",
+    "truncated": true
+  },
+  {
+    "ticker": "PHR",
+    "description_preview": "Phreesia, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "PI",
+    "description_preview": "Impinj, Inc. desi",
+    "truncated": true
+  },
+  {
+    "ticker": "PINS",
+    "description_preview": "Pinterest, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "PJT",
+    "description_preview": "PJT Partners is a",
+    "truncated": true
+  },
+  {
+    "ticker": "PKOH",
+    "description_preview": "Park-Ohio Holding",
+    "truncated": true
+  },
+  {
+    "ticker": "PL",
+    "description_preview": "Planet Labs PBC i",
+    "truncated": true
+  },
+  {
+    "ticker": "PLAB",
+    "description_preview": "Photronics, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "PLD",
+    "description_preview": "Prologis is a glo",
+    "truncated": true
+  },
+  {
+    "ticker": "PLMR",
+    "description_preview": "Palomar Holdings,",
+    "truncated": true
+  },
+  {
+    "ticker": "PLPC",
+    "description_preview": "Preformed Line Pr",
+    "truncated": true
+  },
+  {
+    "ticker": "PLTK",
+    "description_preview": "Playtika Holding",
+    "truncated": true
+  },
+  {
+    "ticker": "PLTR",
+    "description_preview": "Palantir Technolo",
+    "truncated": true
+  },
+  {
+    "ticker": "PRCH",
+    "description_preview": "Porch Group descr",
+    "truncated": true
+  },
+  {
+    "ticker": "PLUS",
+    "description_preview": "ePlus inc. operat",
+    "truncated": true
+  },
+  {
+    "ticker": "PLYM",
+    "description_preview": "Plymouth Industri",
+    "truncated": true
+  },
+  {
+    "ticker": "PMT",
+    "description_preview": "PennyMac Mortgage",
+    "truncated": true
+  },
+  {
+    "ticker": "PMTR",
+    "description_preview": "Perimeter Acquisi",
+    "truncated": true
+  },
+  {
+    "ticker": "PNFP",
+    "description_preview": "Pinnacle Financia",
+    "truncated": true
+  },
+  {
+    "ticker": "PNNT",
+    "description_preview": "PennantPark Inves",
+    "truncated": true
+  },
+  {
+    "ticker": "POET",
+    "description_preview": "POET Technologies",
+    "truncated": true
+  },
+  {
+    "ticker": "PR",
+    "description_preview": "Permian Resources",
+    "truncated": true
+  },
+  {
+    "ticker": "PRAA",
+    "description_preview": "PRA Group, Inc. i",
+    "truncated": true
+  },
+  {
+    "ticker": "PRG",
+    "description_preview": "PROG Holdings, In",
+    "truncated": true
+  },
+  {
+    "ticker": "PRM",
+    "description_preview": "Perimeter Solutio",
+    "truncated": true
+  },
+  {
+    "ticker": "PRMB",
+    "description_preview": "Primo Brands Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "PRTH",
+    "description_preview": "Priority Technolo",
+    "truncated": true
+  },
+  {
+    "ticker": "PSA",
+    "description_preview": "Public Storage is",
+    "truncated": true
+  },
+  {
+    "ticker": "PSEC",
+    "description_preview": "Prospect Capital",
+    "truncated": true
+  },
+  {
+    "ticker": "PSMT",
+    "description_preview": "PriceSmart operat",
+    "truncated": true
+  },
+  {
+    "ticker": "PSNY",
+    "description_preview": "Polestar Automoti",
+    "truncated": true
+  },
+  {
+    "ticker": "PSTG",
+    "description_preview": "Pure Storage, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "PSTL",
+    "description_preview": "Postal Realty Tru",
+    "truncated": true
+  },
+  {
+    "ticker": "PTCT",
+    "description_preview": "PTC Therapeutics",
+    "truncated": true
+  },
+  {
+    "ticker": "PUBM",
+    "description_preview": "PubMatic, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "PURR",
+    "description_preview": "Hyperliquid Strat",
+    "truncated": true
+  },
+  {
+    "ticker": "PVLA",
+    "description_preview": "Palvella Therapeu",
+    "truncated": true
+  },
+  {
+    "ticker": "PWP",
+    "description_preview": "Perella Weinberg",
+    "truncated": true
+  },
+  {
+    "ticker": "QFIN",
+    "description_preview": "Qifu Technology,",
+    "truncated": true
+  },
+  {
+    "ticker": "QNST",
+    "description_preview": "QuinStreet, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "QS",
+    "description_preview": "QuantumScape Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "QSR",
+    "description_preview": "Restaurant Brands",
+    "truncated": true
+  },
+  {
+    "ticker": "QTRX",
+    "description_preview": "Quanterix Corpora",
+    "truncated": true
+  },
+  {
+    "ticker": "QUAD",
+    "description_preview": "Quad is a marketi",
+    "truncated": true
+  },
+  {
+    "ticker": "QUBT",
+    "description_preview": "Quantum Computing",
+    "truncated": true
+  },
+  {
+    "ticker": "QXO",
+    "description_preview": "QXO, Inc. has two",
+    "truncated": true
+  },
+  {
+    "ticker": "RARE",
+    "description_preview": "Ultragenyx Pharma",
+    "truncated": true
+  },
+  {
+    "ticker": "RBB",
+    "description_preview": "RBB Bancorp is a",
+    "truncated": true
+  },
+  {
+    "ticker": "RBC",
+    "description_preview": "RBC Bearings Inco",
+    "truncated": true
+  },
+  {
+    "ticker": "RBCAA",
+    "description_preview": "Republic Bancorp,",
+    "truncated": true
+  },
+  {
+    "ticker": "RBLX",
+    "description_preview": "Roblox Corporatio",
+    "truncated": true
+  },
+  {
+    "ticker": "RBRK",
+    "description_preview": "Rubrik is a data",
+    "truncated": true
+  },
+  {
+    "ticker": "RC",
+    "description_preview": "Ready Capital Cor",
+    "truncated": true
+  },
+  {
+    "ticker": "RCI",
+    "description_preview": "The provided docu",
+    "truncated": true
+  },
+  {
+    "ticker": "RCUS",
+    "description_preview": "Arcus Biosciences",
+    "truncated": true
+  },
+  {
+    "ticker": "RDDT",
+    "description_preview": "Reddit, Inc. oper",
+    "truncated": true
+  },
+  {
+    "ticker": "RDNT",
+    "description_preview": "RadNet, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "RDVT",
+    "description_preview": "Red Violet, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "REGN",
+    "description_preview": "Regeneron Pharmac",
+    "truncated": true
+  },
+  {
+    "ticker": "RELY",
+    "description_preview": "Remitly is a prov",
+    "truncated": true
+  },
+  {
+    "ticker": "REPL",
+    "description_preview": "Replimune Group,",
+    "truncated": true
+  },
+  {
+    "ticker": "REPX",
+    "description_preview": "Riley Permian is",
+    "truncated": true
+  },
+  {
+    "ticker": "RERE",
+    "description_preview": "ATRenew Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "REX",
+    "description_preview": "REX American Reso",
+    "truncated": true
+  },
+  {
+    "ticker": "REXR",
+    "description_preview": "Rexford Industria",
+    "truncated": true
+  },
+  {
+    "ticker": "RGC",
+    "description_preview": "Regencell Bioscie",
+    "truncated": true
+  },
+  {
+    "ticker": "RH",
+    "description_preview": "RH is a luxury li",
+    "truncated": true
+  },
+  {
+    "ticker": "RIO",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "RIVN",
+    "description_preview": "Rivian Automotive",
+    "truncated": true
+  },
+  {
+    "ticker": "RKLB",
+    "description_preview": "Rocket Lab is an",
+    "truncated": true
+  },
+  {
+    "ticker": "RKT",
+    "description_preview": "Rocket Companies,",
+    "truncated": true
+  },
+  {
+    "ticker": "RL",
+    "description_preview": "Ralph Lauren Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "SIMA",
+    "description_preview": "SIM Acquisition C",
+    "truncated": true
+  },
+  {
+    "ticker": "STLD",
+    "description_preview": "Steel Dynamics, I",
+    "truncated": true
+  },
+  {
+    "ticker": "TENB",
+    "description_preview": "Tenable Holdings,",
+    "truncated": true
+  },
+  {
+    "ticker": "TFSL",
+    "description_preview": "TFS Financial Cor",
+    "truncated": true
+  },
+  {
+    "ticker": "TGLS",
+    "description_preview": "Tecnoglass is a v",
+    "truncated": true
+  },
+  {
+    "ticker": "THO",
+    "description_preview": "Thor Industries,",
+    "truncated": true
+  },
+  {
+    "ticker": "TIPT",
+    "description_preview": "Tiptree is a comp",
+    "truncated": true
+  },
+  {
+    "ticker": "TK",
+    "description_preview": "Teekay Corporatio",
+    "truncated": true
+  },
+  {
+    "ticker": "TKR",
+    "description_preview": "The Timken Compan",
+    "truncated": true
+  },
+  {
+    "ticker": "TLK",
+    "description_preview": "PT Telekomunikasi",
+    "truncated": true
+  },
+  {
+    "ticker": "TLX",
+    "description_preview": "Telix Pharmaceuti",
+    "truncated": true
+  },
+  {
+    "ticker": "TMDX",
+    "description_preview": "TransMedics Group",
+    "truncated": true
+  },
+  {
+    "ticker": "TME",
+    "description_preview": "Tencent Music Ent",
+    "truncated": true
+  },
+  {
+    "ticker": "TNGX",
+    "description_preview": "Tango Therapeutic",
+    "truncated": true
+  },
+  {
+    "ticker": "TOST",
+    "description_preview": "Toast, Inc. provi",
+    "truncated": true
+  },
+  {
+    "ticker": "TPC",
+    "description_preview": "Tutor Perini Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "TPG",
+    "description_preview": "TPG is a global a",
+    "truncated": true
+  },
+  {
+    "ticker": "TPH",
+    "description_preview": "Tri Pointe Homes,",
+    "truncated": true
+  },
+  {
+    "ticker": "TR",
+    "description_preview": "Tootsie Roll Indu",
+    "truncated": true
+  },
+  {
+    "ticker": "TREE",
+    "description_preview": "LendingTree, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "TRGP",
+    "description_preview": "Targa Resources C",
+    "truncated": true
+  },
+  {
+    "ticker": "TRIN",
+    "description_preview": "The provided docu",
+    "truncated": true
+  },
+  {
+    "ticker": "TRNO",
+    "description_preview": "Terreno Realty Co",
+    "truncated": true
+  },
+  {
+    "ticker": "TRUP",
+    "description_preview": "Trupanion, Inc. p",
+    "truncated": true
+  },
+  {
+    "ticker": "TRVI",
+    "description_preview": "Trevi Therapeutic",
+    "truncated": true
+  },
+  {
+    "ticker": "TSLA",
+    "description_preview": "The company desig",
+    "truncated": true
+  },
+  {
+    "ticker": "TSN",
+    "description_preview": "Tyson Foods, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "TTAN",
+    "description_preview": "ServiceTitan prov",
+    "truncated": true
+  },
+  {
+    "ticker": "TTD",
+    "description_preview": "The Trade Desk, I",
+    "truncated": true
+  },
+  {
+    "ticker": "TTGT",
+    "description_preview": "TechTarget, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "TWI",
+    "description_preview": "Titan Internation",
+    "truncated": true
+  },
+  {
+    "ticker": "TV",
+    "description_preview": "Grupo Televisa, S",
+    "truncated": true
+  },
+  {
+    "ticker": "TWFG",
+    "description_preview": "TWFG, Inc. is an",
+    "truncated": true
+  },
+  {
+    "ticker": "TWST",
+    "description_preview": "Twist Bioscience",
+    "truncated": true
+  },
+  {
+    "ticker": "TXG",
+    "description_preview": "10x Genomics, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "TYRA",
+    "description_preview": "Tyra Biosciences,",
+    "truncated": true
+  },
+  {
+    "ticker": "UA",
+    "description_preview": "Under Armour, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "UAA",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "UDMY",
+    "description_preview": "Udemy is a global",
+    "truncated": true
+  },
+  {
+    "ticker": "UEC",
+    "description_preview": "Uranium Energy Co",
+    "truncated": true
+  },
+  {
+    "ticker": "UHAL",
+    "description_preview": "U-Haul Holding Co",
+    "truncated": true
+  },
+  {
+    "ticker": "UHAL-B",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "UHS",
+    "description_preview": "Universal Health",
+    "truncated": true
+  },
+  {
+    "ticker": "UHT",
+    "description_preview": "Universal Health",
+    "truncated": true
+  },
+  {
+    "ticker": "UI",
+    "description_preview": "Ubiquiti Inc. dev",
+    "truncated": true
+  },
+  {
+    "ticker": "UMAC",
+    "description_preview": "Unusual Machines,",
+    "truncated": true
+  },
+  {
+    "ticker": "UMC",
+    "description_preview": "United Microelect",
+    "truncated": true
+  },
+  {
+    "ticker": "UMH",
+    "description_preview": "UMH Properties, I",
+    "truncated": true
+  },
+  {
+    "ticker": "UNFI",
+    "description_preview": "United Natural Fo",
+    "truncated": true
+  },
+  {
+    "ticker": "UNTY",
+    "description_preview": "Unity Bancorp, In",
+    "truncated": true
+  },
+  {
+    "ticker": "UPST",
+    "description_preview": "Upstart operates",
+    "truncated": true
+  },
+  {
+    "ticker": "URBN",
+    "description_preview": "Urban Outfitters,",
+    "truncated": true
+  },
+  {
+    "ticker": "USPH",
+    "description_preview": "U.S. Physical The",
+    "truncated": true
+  },
+  {
+    "ticker": "UTHR",
+    "description_preview": "United Therapeuti",
+    "truncated": true
+  },
+  {
+    "ticker": "UUUU",
+    "description_preview": "Energy Fuels prod",
+    "truncated": true
+  },
+  {
+    "ticker": "UVSP",
+    "description_preview": "Univest Financial",
+    "truncated": true
+  },
+  {
+    "ticker": "UWMC",
+    "description_preview": "UWM Holdings Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "UXIN",
+    "description_preview": "Uxin Limited is a",
+    "truncated": true
+  },
+  {
+    "ticker": "VEEV",
+    "description_preview": "Veeva Systems Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "VEL",
+    "description_preview": "Velocity Financia",
+    "truncated": true
+  },
+  {
+    "ticker": "VENU",
+    "description_preview": "Venu Holding Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "VERA",
+    "description_preview": "Vera Therapeutics",
+    "truncated": true
+  },
+  {
+    "ticker": "VERI",
+    "description_preview": "Veritone, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "VFF",
+    "description_preview": "Village Farms Int",
+    "truncated": true
+  },
+  {
+    "ticker": "VG",
+    "description_preview": "Venture Global is",
+    "truncated": true
+  },
+  {
+    "ticker": "VIA",
+    "description_preview": "Via Transportatio",
+    "truncated": true
+  },
+  {
+    "ticker": "VINP",
+    "description_preview": "Vinci Compass is",
+    "truncated": true
+  },
+  {
+    "ticker": "VIPS",
+    "description_preview": "Vipshop Holdings",
+    "truncated": true
+  },
+  {
+    "ticker": "VIRT",
+    "description_preview": "Virtu Financial,",
+    "truncated": true
+  },
+  {
+    "ticker": "VIST",
+    "description_preview": "Vista Energy, S.A",
+    "truncated": true
+  },
+  {
+    "ticker": "VITL",
+    "description_preview": "Vital Farms packa",
+    "truncated": true
+  },
+  {
+    "ticker": "VIV",
+    "description_preview": "Telefônica Brasil",
+    "truncated": true
+  },
+  {
+    "ticker": "VKTX",
+    "description_preview": "Viking Therapeuti",
+    "truncated": true
+  },
+  {
+    "ticker": "VNDA",
+    "description_preview": "Vanda Pharmaceuti",
+    "truncated": true
+  },
+  {
+    "ticker": "VNET",
+    "description_preview": "VNET Group, Inc.",
+    "truncated": true
+  },
+  {
+    "ticker": "VNO",
+    "description_preview": "Vornado Realty Tr",
+    "truncated": true
+  },
+  {
+    "ticker": "VOXR",
+    "description_preview": "Vox Royalty Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "VRNS",
+    "description_preview": "Varonis is a data",
+    "truncated": true
+  },
+  {
+    "ticker": "VRSN",
+    "description_preview": "Verisign, Inc. is",
+    "truncated": true
+  },
+  {
+    "ticker": "VSAT",
+    "description_preview": "Viasat, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "VSH",
+    "description_preview": "Vishay Intertechn",
+    "truncated": true
+  },
+  {
+    "ticker": "VTS",
+    "description_preview": "Vitesse Energy, I",
+    "truncated": true
+  },
+  {
+    "ticker": "VTYX",
+    "description_preview": "Ventyx Bioscience",
+    "truncated": true
+  },
+  {
+    "ticker": "W",
+    "description_preview": "Wayfair Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "WAB",
+    "description_preview": "Westinghouse Air",
+    "truncated": true
+  },
+  {
+    "ticker": "WAL",
+    "description_preview": "Western Alliance",
+    "truncated": true
+  },
+  {
+    "ticker": "WAY",
+    "description_preview": "Waystar Holding C",
+    "truncated": true
+  },
+  {
+    "ticker": "WB",
+    "description_preview": "Weibo Corporation",
+    "truncated": true
+  },
+  {
+    "ticker": "WBTN",
+    "description_preview": "WEBTOON Entertain",
+    "truncated": true
+  },
+  {
+    "ticker": "WCN",
+    "description_preview": "Waste Connections",
+    "truncated": true
+  },
+  {
+    "ticker": "WDAY",
+    "description_preview": "Workday, Inc. pro",
+    "truncated": true
+  },
+  {
+    "ticker": "WDH",
+    "description_preview": "Waterdrop Inc. op",
+    "truncated": true
+  },
+  {
+    "ticker": "WENN",
+    "description_preview": "Wen Acquisition C",
+    "truncated": true
+  },
+  {
+    "ticker": "WEST",
+    "description_preview": "Westrock Coffee C",
+    "truncated": true
+  },
+  {
+    "ticker": "WH",
+    "description_preview": "Wyndham Hotels &",
+    "truncated": true
+  },
+  {
+    "ticker": "WHD",
+    "description_preview": "Cactus, Inc. desi",
+    "truncated": true
+  },
+  {
+    "ticker": "WKC",
+    "description_preview": "World Kinect Corp",
+    "truncated": true
+  },
+  {
+    "ticker": "WLFC",
+    "description_preview": "Willis Lease Fina",
+    "truncated": true
+  },
+  {
+    "ticker": "WLK",
+    "description_preview": "Westlake Corporat",
+    "truncated": true
+  },
+  {
+    "ticker": "WLTH",
+    "description_preview": "Wealthfront Corpo",
+    "truncated": true
+  },
+  {
+    "ticker": "WLY",
+    "description_preview": "John Wiley & Sons",
+    "truncated": true
+  },
+  {
+    "ticker": "WMG",
+    "description_preview": "Warner Music Grou",
+    "truncated": true
+  },
+  {
+    "ticker": "WMK",
+    "description_preview": "Weis Markets, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "WOR",
+    "description_preview": "Worthington Enter",
+    "truncated": true
+  },
+  {
+    "ticker": "WRB",
+    "description_preview": "W. R. Berkley Cor",
+    "truncated": true
+  },
+  {
+    "ticker": "WRBY",
+    "description_preview": "Warby Parker is a",
+    "truncated": true
+  },
+  {
+    "ticker": "WRD",
+    "description_preview": "WeRide Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "WS",
+    "description_preview": "Worthington Steel",
+    "truncated": true
+  },
+  {
+    "ticker": "WSO",
+    "description_preview": "Watsco, Inc. is t",
+    "truncated": true
+  },
+  {
+    "ticker": "WT",
+    "description_preview": "WisdomTree is a g",
+    "truncated": true
+  },
+  {
+    "ticker": "WTFC",
+    "description_preview": "Wintrust Financia",
+    "truncated": true
+  },
+  {
+    "ticker": "WVE",
+    "description_preview": "Wave Life Science",
+    "truncated": true
+  },
+  {
+    "ticker": "XFLT",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "XMTR",
+    "description_preview": "Xometry, Inc. ope",
+    "truncated": true
+  },
+  {
+    "ticker": "XNCR",
+    "description_preview": "Xencor, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "XP",
+    "description_preview": "XP Inc. is a tech",
+    "truncated": true
+  },
+  {
+    "ticker": "XPEV",
+    "description_preview": "XPeng Inc. is a C",
+    "truncated": true
+  },
+  {
+    "ticker": "XPO",
+    "description_preview": "XPO, Inc. is a pr",
+    "truncated": true
+  },
+  {
+    "ticker": "XYZ",
+    "description_preview": "Block, Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "YALA",
+    "description_preview": "Yalla Group Limit",
+    "truncated": true
+  },
+  {
+    "ticker": "YELP",
+    "description_preview": "Yelp Inc. connect",
+    "truncated": true
+  },
+  {
+    "ticker": "YMM",
+    "description_preview": "Full Truck Allian",
+    "truncated": true
+  },
+  {
+    "ticker": "YOU",
+    "description_preview": "Clear Secure, Inc",
+    "truncated": true
+  },
+  {
+    "ticker": "YRD",
+    "description_preview": "Yiren Digital Ltd",
+    "truncated": true
+  },
+  {
+    "ticker": "Z",
+    "description_preview": "Zillow Group is a",
+    "truncated": true
+  },
+  {
+    "ticker": "ZBIO",
+    "description_preview": "Zenas BioPharma i",
+    "truncated": true
+  },
+  {
+    "ticker": "ZETA",
+    "description_preview": "Zeta is a company",
+    "truncated": true
+  },
+  {
+    "ticker": "ZEUS",
+    "description_preview": "Olympic Steel, In",
+    "truncated": true
+  },
+  {
+    "ticker": "ZG",
+    "description_preview": "Error - 'str' obj",
+    "truncated": true
+  },
+  {
+    "ticker": "ZLAB",
+    "description_preview": "Zai Lab is a glob",
+    "truncated": true
+  },
+  {
+    "ticker": "ZM",
+    "description_preview": "Zoom Communicatio",
+    "truncated": true
+  },
+  {
+    "ticker": "ZS",
+    "description_preview": "Zscaler is a clou",
+    "truncated": true
+  },
+  {
+    "ticker": "ZUMZ",
+    "description_preview": "Zumiez Inc. is a",
+    "truncated": true
+  },
+  {
+    "ticker": "ZURA",
+    "description_preview": "Zura Bio Limited",
+    "truncated": true
+  },
+  {
+    "ticker": "ZVRA",
+    "description_preview": "Zevra Therapeutic",
+    "truncated": true
+  }
+]
